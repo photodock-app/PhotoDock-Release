@@ -5,7 +5,7 @@ Android와 iPhone을 지원하며, 백업한 파일이 원본과 같은지 확�
 
 **[설치 프로그램 내려받기](https://github.com/photodock-app/PhotoDock-Release/releases/latest)** — `PhotoDock-Setup-버전.exe` 파일을 받아 실행하세요.
 
-- **필요한 환경:** Windows 10 버전 2004 이상 또는 Windows 11, 64비트
+- **필요한 환경:** Windows 10 버전 2004 이상(64비트 또는 32비트) 또는 Windows 11
 - **설치:** 관리자 권한이 필요 없습니다. 설치하는 동안 본체 파일(약 46MB)을 내려받으므로 인터넷에 연결되어 있어야 합니다.
 - **이용 조건:** 기업 및 단체 또는 개인을 포함한 모든 사용자에게 무료로 제공됩니다.
 - **제거:** Windows 설정의 앱 목록에서 제거합니다. 백업한 사진과 PhotoDock의 설정, 작업 이력은 지워지지 않습니다.
@@ -19,7 +19,7 @@ PhotoDock backs up the photos and videos of an Android phone or iPhone to a Wind
 
 **[Download the setup program](https://github.com/photodock-app/PhotoDock-Release/releases/latest)** and run `PhotoDock-Setup-<version>.exe`.
 
-- **Requires** Windows 10 version 2004 or later, or Windows 11, 64-bit
+- **Requires** Windows 10 version 2004 or later (64-bit or 32-bit), or Windows 11
 - **Setup** needs no administrator rights. It downloads the app (about 46 MB) while installing.
 - **Free of charge** for all users, including companies, organizations and individuals.
 - **Uninstall** from the list of apps in Windows. Your backups, the settings and the history stay.
